@@ -1,0 +1,102 @@
+TOKENS:
+Smallest unit of the code
+ex; n=10
+n : token
+= : token
+10 : token
+a =identifier, =- operators, 20-literals, if-keyword, :-punctuations
+
+STATEMENTS:
+ A single line of code that performs
+
+Comments : 
+for understanding of the code
+two types of comments:
+#single line
+'''
+multiple
+line
+'''
+
+Variable rules :
+variable are knowns as containers
+1. A-Z, a-z, 0-9, _
+2. A-Z, a-z,_
+3. keywords X
+4. case sensitive
+for ex 
+myvar is valid
+Myvar is valid
+1myvar is Invalid
+my-var is INvalid
+my_var is valid
+
+Assigning single,multiple values:
+a,b,c=10 is invalid
+a,b,c = 10,20,30 is valid
+a=b=c=10 is valid
+
+SWAPPING OF TWO NUMBERS:
+a=10
+b=20
+a,b=b,a
+
+output:
+a=20
+b=10
+
+DATA TYPES:
+A) NUMERIC
+1. Integer(int)
+2. float
+3. complex
+
+a=10
+type(a)
+<class 'int'>
+
+a =10.23
+type(a)
+<class 'float'>
+
+a = 2+4j
+type(a)
+<class 'complex'>
+
+B) SEQUENCIAL
+1.string(str)- immutable,ordered
+2.list-        mutable,ordered,duplicates are allowed,heterogenous
+3.tuple-       immutable,ordered,duplicates are allowed
+
+C) MAPPING
+1. set -       mu,inord,no dupl(collection of unique elements)
+2. dict-       mu,ord(collection of key value pairs)
+
+D)Boolean
+1. True
+2. False
+
+E) NONE DATATYPE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
